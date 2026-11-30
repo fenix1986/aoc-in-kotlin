@@ -1,3 +1,8 @@
+package year2025
+
+import common.println
+import common.readInput
+
 fun main() {
     fun count(l: Long): Long {
         val str = l.toString()
@@ -59,7 +64,7 @@ fun main() {
         return result2
     }
 
-    val input = readInput("Day02")
+    val input = readInput(2025, "Day02")
     part1(input).println()
     part2(input).println()
 }

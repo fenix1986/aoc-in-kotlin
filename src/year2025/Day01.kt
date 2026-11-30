@@ -1,3 +1,8 @@
+package year2025
+
+import common.println
+import common.readInput
+
 fun main() {
     fun part1(input: List<String>): Int {
         var result = 0L
@@ -45,7 +50,7 @@ fun main() {
         return result2.toInt()
     }
 
-    val input = readInput("Day01")
+    val input = readInput(2025, "Day01")
     part1(input).println()
     part2(input).println()
 }

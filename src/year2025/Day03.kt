@@ -1,3 +1,8 @@
+package year2025
+
+import common.println
+import common.readInput
+
 fun main() {
     fun maxSubsequence(s: String, maxLength: Int): Long {
         val n = s.length
@@ -44,7 +49,7 @@ fun main() {
         return result2
     }
 
-    val input = readInput("Day03")
+    val input = readInput(2025, "Day03")
     part1(input).println()
     part2(input).println()
 }
