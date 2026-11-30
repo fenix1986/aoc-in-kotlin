@@ -1,4 +1,4 @@
-rootProject.name = "aoc-2025-in-kotlin"
+rootProject.name = "aoc-in-kotlin"
 
 dependencyResolutionManagement {
     repositories {
